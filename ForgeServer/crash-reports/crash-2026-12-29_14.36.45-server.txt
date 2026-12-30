@@ -1,0 +1,112 @@
+---- Minecraft Crash Report ----
+// Hi. I'm Minecraft, and I'm a crashaholic.
+
+Time: 2026-12-29 14:36:45
+Description: Exception in server tick loop
+
+java.lang.IllegalStateException: Missing backpack player capability
+	at TRANSFORMER/fabricated_backpacks@1.1.0+mc26.4/com.kadamitas.fabricatedbackpacks.platform.attachment.PlayerBackpackData.lambda$of$0(PlayerBackpackData.java:28) ~[fabricated-backpacks-forge-1.1.0-mc26.4.jar!/:1.1.0+mc26.4]
+	at TRANSFORMER/net.minecraftforge.forge@67.0.8/net.minecraftforge.common.util.LazyOptional.orElseThrow(LazyOptional.java:257) ~[forge-26.4-67.0.8-universal.jar!/:?]
+	at TRANSFORMER/fabricated_backpacks@1.1.0+mc26.4/com.kadamitas.fabricatedbackpacks.platform.attachment.PlayerBackpackData.of(PlayerBackpackData.java:28) ~[fabricated-backpacks-forge-1.1.0-mc26.4.jar!/:1.1.0+mc26.4]
+	at TRANSFORMER/fabricated_backpacks@1.1.0+mc26.4/com.kadamitas.fabricatedbackpacks.platform.attachment.Attachments.getEquipped(Attachments.java:69) ~[fabricated-backpacks-forge-1.1.0-mc26.4.jar!/:1.1.0+mc26.4]
+	at TRANSFORMER/fabricated_backpacks@1.1.0+mc26.4/com.kadamitas.fabricatedbackpacks.equipment.BackpackEquipment.get(BackpackEquipment.java:16) ~[fabricated-backpacks-forge-1.1.0-mc26.4.jar!/:1.1.0+mc26.4]
+	at TRANSFORMER/fabricated_backpacks@1.1.0+mc26.4/com.kadamitas.fabricatedbackpacks.equipment.BackpackEquipment.inventory(BackpackEquipment.java:23) ~[fabricated-backpacks-forge-1.1.0-mc26.4.jar!/:1.1.0+mc26.4]
+	at TRANSFORMER/fabricated_backpacks@1.1.0+mc26.4/com.kadamitas.fabricatedbackpacks.gameplay.BackpackRuntime.roots(BackpackRuntime.java:76) ~[fabricated-backpacks-forge-1.1.0-mc26.4.jar!/:1.1.0+mc26.4]
+	at TRANSFORMER/fabricated_backpacks@1.1.0+mc26.4/com.kadamitas.fabricatedbackpacks.gameplay.BackpackRuntime.physicalCarried(BackpackRuntime.java:72) ~[fabricated-backpacks-forge-1.1.0-mc26.4.jar!/:1.1.0+mc26.4]
+	at TRANSFORMER/fabricated_backpacks@1.1.0+mc26.4/com.kadamitas.fabricatedbackpacks.gameplay.BackpackRuntime.tick(BackpackRuntime.java:103) ~[fabricated-backpacks-forge-1.1.0-mc26.4.jar!/:1.1.0+mc26.4]
+	at TRANSFORMER/fabricated_backpacks@1.1.0+mc26.4/com.kadamitas.fabricatedbackpacks.platform.ForgeStartup.lambda$new$8(ForgeStartup.java:60) ~[fabricated-backpacks-forge-1.1.0-mc26.4.jar!/:1.1.0+mc26.4]
+	at SECURE-BOOTSTRAP/net.minecraftforge.eventbus/net.minecraftforge.eventbus.internal.InvokerFactory.lambda$createInvokerFromUnwrapped$10(InvokerFactory.java:244) ~[eventbus-7.0.6.jar!/:7.0.6]
+	at SECURE-BOOTSTRAP/net.minecraftforge.eventbus/net.minecraftforge.eventbus.internal.EventBusImpl.post(EventBusImpl.java:62) ~[eventbus-7.0.6.jar!/:7.0.6]
+	at TRANSFORMER/net.minecraftforge.forge@67.0.8/net.minecraftforge.event.ForgeEventFactory.onPostServerTick(ForgeEventFactory.java:746) ~[forge-26.4-67.0.8-universal.jar!/:?]
+	at TRANSFORMER/minecraft@26.4/net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1009) ~[forge-26.4-67.0.8-server.jar!/:?]
+	at TRANSFORMER/minecraft@26.4/net.minecraft.server.dedicated.DedicatedServer.tickServer(DedicatedServer.java:314) ~[forge-26.4-67.0.8-server.jar!/:?]
+	at TRANSFORMER/minecraft@26.4/net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1019) ~[forge-26.4-67.0.8-server.jar!/:?]
+	at TRANSFORMER/minecraft@26.4/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:760) [forge-26.4-67.0.8-server.jar!/:?]
+	at TRANSFORMER/minecraft@26.4/net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:296) [forge-26.4-67.0.8-server.jar!/:?]
+	at java.base/java.lang.Thread.run(Thread.java:1527) [?:?]
+Transformer Audit:
+  com.kadamitas.fabricatedbackpacks.equipment.BackpackEquipment
+    REASON: classloading
+  com.kadamitas.fabricatedbackpacks.gameplay.BackpackRuntime
+    REASON: classloading
+  com.kadamitas.fabricatedbackpacks.platform.ForgeStartup
+    REASON: classloading
+  com.kadamitas.fabricatedbackpacks.platform.attachment.Attachments
+    REASON: classloading
+  com.kadamitas.fabricatedbackpacks.platform.attachment.PlayerBackpackData
+    REASON: classloading
+  net.minecraft.server.MinecraftServer
+    REASON: mixin
+    PLUGIN: accesstransformer:BEFORE
+    REASON: classloading
+    PLUGIN: accesstransformer:BEFORE
+    PLUGIN: mixin:APP:xaeroworldmap.mixins.json:MixinMinecraftServer
+    PLUGIN: mixin:AFTER
+  net.minecraft.server.dedicated.DedicatedServer
+    REASON: classloading
+    PLUGIN: accesstransformer:BEFORE
+  net.minecraftforge.common.util.LazyOptional
+    REASON: classloading
+  net.minecraftforge.event.ForgeEventFactory
+    REASON: classloading
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+Details:
+	Minecraft Version: 26.4
+	Minecraft Version ID: 26.4
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 27.0.1.1, Oracle Corporation
+	Java VM Version: Java HotSpot(TM) 64-Bit Server VM (mixed mode, sharing), Oracle Corporation
+	Memory: 129388752 bytes (123 MiB) / 943718400 bytes (900 MiB) up to 8547991552 bytes (8152 MiB)
+	Memory (heap): init: 008MiB, used: 776MiB, committed: 900MiB, max: 8152MiB
+	Memory (non-heap): init: 007MiB, used: 209MiB, committed: 237MiB, max: 000MiB
+	CPUs: 24
+	hardware: ~~ERROR~~ IllegalStateException: No SystemInfoProvider found. Add oshi-core or oshi-core-ffm as a dependency, or use oshi-common alone if on Linux or NetBSD (native-free provider).
+	software: ~~ERROR~~ IllegalStateException: No SystemInfoProvider found. Add oshi-core or oshi-core-ffm as a dependency, or use oshi-common alone if on Linux or NetBSD (native-free provider).
+	JVM Flags: 2 total; -XX:+UseCompactObjectHeaders -XX:StackShadowPages=32
+	Debug Flags: 0 total; 
+	Server Running: true
+	All players: 2 / 20; ServerPlayer{name=Randommake, id=60, pos=[-332.58,88.00,129.96], mode=SURVIVAL, permission=owner, level=ServerLevel[world], debug=forge(0 mods)}, ServerPlayer{name=Cherrybread69, id=286, pos=[-333.67,87.00,127.30], mode=SURVIVAL, permission=none, level=ServerLevel[world], debug=forge(0 mods)}
+	Active Data Packs: vanilla, mod:xaerolib (incompatible), mod:voicechat, mod:forge, mod:hunter, mod:xaeroworldmap (incompatible), mod:fallingtree, mod:papyrus, mod:supermartijn642configlib, mod:fabricated_backpacks
+	Available Data Packs: minecart_improvements, mod:fabricated_backpacks, mod:fallingtree, mod:forge, mod:hunter, mod:papyrus, mod:supermartijn642configlib, mod:voicechat, mod:xaerolib (incompatible), mod:xaeroworldmap (incompatible), redstone_experiments, trade_rebalance, vanilla
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Stable
+	World Seed: -1118222213119962801
+	Suppressed Exceptions: ~~NONE~~
+	Is Modded: Definitely; Server brand changed to 'forge'
+	Type: Dedicated Server
+	ModLauncher: 10.2
+	ModLauncher launch target: forge_server
+	ModLauncher naming: mcp
+	ModLauncher services: 
+		/ slf4jfixer PLUGINSERVICE 
+		/ runtimedistcleaner PLUGINSERVICE 
+		/ runtime_enum_extender PLUGINSERVICE 
+		/ capability_token_subclass PLUGINSERVICE 
+		/ accesstransformer PLUGINSERVICE 
+		/ mixin PLUGINSERVICE 
+		/ fml TRANSFORMATIONSERVICE 
+		/ forge TRANSFORMATIONSERVICE 
+		/ mixin TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		minecraft@67.0.8
+		lowcodefml@67.0.8
+		javafml@67.0.8
+	Mod List: 
+		forge-26.4-67.0.8-server.jar                      |Minecraft                     |minecraft                     |26.4                |DONE      |Manifest: NOSIGNATURE
+		/xaerolib-forge-26.4-1.9.1.jar                    |XaeroLib                      |xaerolib                      |1.9.1               |DONE      |Manifest: NOSIGNATURE
+		FallingTree-26.4-25.jar                           |FallingTree                   |fallingtree                   |25                  |DONE      |Manifest: NOSIGNATURE
+		voicechat-forge-2.6.28-26.4.jar                   |Simple Voice Chat             |voicechat                     |2.6.28+26.4         |DONE      |Manifest: NOSIGNATURE
+		papyrus-1.1.0-forge-mc26.4.jar                    |Papyrus Config Library        |papyrus                       |1.1.0               |DONE      |Manifest: NOSIGNATURE
+		forge-26.4-67.0.8-universal.jar                   |Forge                         |forge                         |67.0.8              |DONE      |Manifest: 84:CE:76:E8:45:35:E4:0E:63:86:DF:47:59:80:0F:67:6C:C1:5F:6E:5F:4D:B3:54:47:1A:9F:7F:ED:5E:F2:90
+		/supermartijn642configlib-1.2.0.jar               |SuperMartijn642's Config Libra|supermartijn642configlib      |1.2.0               |DONE      |Manifest: NOSIGNATURE
+		madgod-Alpha-26.4.jar                             |Mad God                       |hunter                        |1.0.0               |DONE      |Manifest: NOSIGNATURE
+		fabricated-backpacks-forge-1.1.0-mc26.4.jar       |Fabricated Backpacks          |fabricated_backpacks          |1.1.0+mc26.4        |DONE      |Manifest: NOSIGNATURE
+		xaeroworldmap-forge-26.4-1.47.8.jar               |Xaero's World Map             |xaeroworldmap                 |1.47.8              |DONE      |Manifest: NOSIGNATURE
+	Crash Report UUID: fff01a38-6ec5-40b1-b1f0-1320cdbc174c
+	FML: 67.0.8
+	Forge: net.minecraftforge:67.0.8

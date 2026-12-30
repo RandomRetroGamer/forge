@@ -1,0 +1,471 @@
+{
+  "format": 2,
+  "capacities": {
+    "copper_backpack": {
+      "slots": 45,
+      "upgrades": 1
+    },
+    "diamond_backpack": {
+      "slots": 108,
+      "upgrades": 5
+    },
+    "backpack": {
+      "slots": 27,
+      "upgrades": 1
+    },
+    "netherite_backpack": {
+      "slots": 120,
+      "upgrades": 7
+    },
+    "gold_backpack": {
+      "slots": 81,
+      "upgrades": 3
+    },
+    "iron_backpack": {
+      "slots": 54,
+      "upgrades": 2
+    }
+  },
+  "storage": {
+    "itemFluidAccess": true,
+    "shareWornBackpacks": true,
+    "displayItems": true,
+    "onlyWornUpgrades": false,
+    "outerUsesChildren": true,
+    "childUpgrades": true,
+    "allowBagInContainerItems": false,
+    "disallowContainerItems": false,
+    "disallowedItems": [],
+    "blockedInteractions": [],
+    "blockedConnections": [],
+    "disableConnections": false,
+    "disableDuplicateChecks": false,
+    "burden": {
+      "enabled": false,
+      "freeBackpacks": 3,
+      "levelsPerExtra": 1,
+      "effect": "minecraft:slowness"
+    }
+  },
+  "capture": {
+    "passiveLimit": 18,
+    "hostileLimit": 72,
+    "excludeInventories": false,
+    "blockedEntities": [],
+    "passiveEntities": [],
+    "hostileEntities": []
+  },
+  "carriers": {
+    "enabled": true,
+    "spawnChance": 0.01,
+    "tierWeights": [
+      625,
+      250,
+      125,
+      25,
+      5,
+      1
+    ],
+    "midMinimumTier": 1,
+    "highMinimumTier": 2,
+    "midDifficulty": 2.0,
+    "highDifficulty": 4.0,
+    "loot": true,
+    "effects": true,
+    "health": true,
+    "armor": true,
+    "enchantments": true,
+    "music": true,
+    "fakePlayerDrops": false,
+    "dropChance": 0.5,
+    "lootingBonus": 0.15,
+    "dropMultipliers": [
+      1.0,
+      1.25,
+      1.5,
+      3.0,
+      4.5,
+      6.0
+    ],
+    "healthPerTier": 5.0,
+    "musicChance": 0.25,
+    "advancedMusicChance": 0.25,
+    "maximumDiscs": 4,
+    "blockedDiscs": [
+      "botania:record_gaia_2",
+      "botania:record_gaia_1"
+    ],
+    "lootTables": {
+      "minecraft:vex": "minecraft:chests/woodland_mansion",
+      "minecraft:creeper": "minecraft:chests/desert_pyramid",
+      "minecraft:drowned": "minecraft:chests/shipwreck_treasure",
+      "minecraft:zombie": "minecraft:chests/simple_dungeon",
+      "minecraft:zombie_villager": "minecraft:chests/village/village_armorer",
+      "minecraft:pillager": "minecraft:chests/pillager_outpost",
+      "minecraft:husk": "minecraft:chests/desert_pyramid",
+      "minecraft:enderman": "minecraft:chests/end_city_treasure",
+      "minecraft:evoker": "minecraft:chests/woodland_mansion",
+      "minecraft:stray": "minecraft:chests/igloo_chest",
+      "minecraft:piglin_brute": "minecraft:chests/bastion_treasure",
+      "minecraft:witch": "minecraft:chests/buried_treasure",
+      "minecraft:wither_skeleton": "minecraft:chests/nether_bridge",
+      "minecraft:vindicator": "minecraft:chests/woodland_mansion",
+      "minecraft:zombified_piglin": "minecraft:chests/bastion_other",
+      "minecraft:skeleton": "minecraft:chests/simple_dungeon",
+      "minecraft:piglin": "minecraft:chests/bastion_bridge"
+    },
+    "colors": {
+      "minecraft:vex": {
+        "body": 11127765,
+        "trim": 7834526
+      },
+      "minecraft:creeper": {
+        "body": 5672005,
+        "trim": 3161133
+      },
+      "minecraft:drowned": {
+        "body": 4558464,
+        "trim": 12033129
+      },
+      "minecraft:zombie": {
+        "body": 6324811,
+        "trim": 4278621
+      },
+      "minecraft:zombie_villager": {
+        "body": 6324811,
+        "trim": 4278621
+      },
+      "minecraft:pillager": {
+        "body": 7041145,
+        "trim": 4472906
+      },
+      "minecraft:husk": {
+        "body": 11048034,
+        "trim": 5587764
+      },
+      "minecraft:enderman": {
+        "body": 2630453,
+        "trim": 10183106
+      },
+      "minecraft:evoker": {
+        "body": 7041145,
+        "trim": 4472906
+      },
+      "minecraft:stray": {
+        "body": 10333870,
+        "trim": 4545376
+      },
+      "minecraft:piglin_brute": {
+        "body": 11632739,
+        "trim": 7095599
+      },
+      "minecraft:witch": {
+        "body": 6638464,
+        "trim": 4010030
+      },
+      "minecraft:wither_skeleton": {
+        "body": 4539970,
+        "trim": 2368799
+      },
+      "minecraft:vindicator": {
+        "body": 7041145,
+        "trim": 4472906
+      },
+      "minecraft:zombified_piglin": {
+        "body": 8687722,
+        "trim": 10579036
+      },
+      "minecraft:skeleton": {
+        "body": 13092019,
+        "trim": 6711137
+      },
+      "minecraft:piglin": {
+        "body": 11632739,
+        "trim": 7095599
+      }
+    }
+  },
+  "chestLoot": true,
+  "upgrades": {
+    "filters": {
+      "pickup_upgrade": {
+        "slots": 9,
+        "columns": 3
+      },
+      "filter_upgrade": {
+        "slots": 9,
+        "columns": 3
+      },
+      "restock_upgrade": {
+        "slots": 9,
+        "columns": 3
+      },
+      "advanced_compacting_upgrade": {
+        "slots": 16,
+        "columns": 4
+      },
+      "advanced_restock_upgrade": {
+        "slots": 16,
+        "columns": 4
+      },
+      "advanced_magnet_upgrade": {
+        "slots": 16,
+        "columns": 4
+      },
+      "advanced_tool_swapper_upgrade": {
+        "slots": 8,
+        "columns": 4
+      },
+      "advanced_pump_upgrade": {
+        "slots": 4,
+        "columns": 4
+      },
+      "compacting_upgrade": {
+        "slots": 9,
+        "columns": 3
+      },
+      "advanced_refill_upgrade": {
+        "slots": 12,
+        "columns": 4
+      },
+      "advanced_pickup_upgrade": {
+        "slots": 16,
+        "columns": 4
+      },
+      "advanced_filter_upgrade": {
+        "slots": 16,
+        "columns": 4
+      },
+      "advanced_void_upgrade": {
+        "slots": 16,
+        "columns": 4
+      },
+      "void_upgrade": {
+        "slots": 9,
+        "columns": 3
+      },
+      "magnet_upgrade": {
+        "slots": 9,
+        "columns": 3
+      },
+      "deposit_upgrade": {
+        "slots": 9,
+        "columns": 3
+      },
+      "advanced_deposit_upgrade": {
+        "slots": 16,
+        "columns": 4
+      },
+      "refill_upgrade": {
+        "slots": 6,
+        "columns": 3
+      },
+      "alchemy_upgrade": {
+        "slots": 4,
+        "columns": 3
+      },
+      "feeding_upgrade": {
+        "slots": 9,
+        "columns": 3
+      },
+      "advanced_alchemy_upgrade": {
+        "slots": 8,
+        "columns": 4
+      },
+      "advanced_feeding_upgrade": {
+        "slots": 16,
+        "columns": 4
+      }
+    },
+    "itemLimits": {
+      "mob_catcher_upgrade": 1,
+      "restock_upgrade": 1,
+      "auto_smoking_upgrade": 1,
+      "advanced_deposit_upgrade": 1,
+      "tool_swapper_upgrade": 1,
+      "advanced_magnet_upgrade": 1,
+      "auto_smelting_upgrade": 1,
+      "advanced_restock_upgrade": 1,
+      "blasting_upgrade": 1,
+      "anvil_upgrade": 1,
+      "smoking_upgrade": 1,
+      "stack_upgrade_tier_1": 3,
+      "stack_upgrade_tier_2": 3,
+      "smithing_upgrade": 1,
+      "stack_upgrade_tier_3": 3,
+      "stack_upgrade_tier_4": 3,
+      "advanced_tool_swapper_upgrade": 1,
+      "battery_upgrade": 1,
+      "everlasting_upgrade": 1,
+      "jukebox_upgrade": 1,
+      "feeding_upgrade": 1,
+      "advanced_pickup_upgrade": 1,
+      "infinity_upgrade": 1,
+      "filter_upgrade": 1,
+      "stack_upgrade_omega_tier": 3,
+      "pump_upgrade": 1,
+      "advanced_mob_catcher_upgrade": 1,
+      "refill_upgrade": 1,
+      "smelting_upgrade": 1,
+      "stonecutter_upgrade": 1,
+      "advanced_jukebox_upgrade": 1,
+      "advanced_feeding_upgrade": 1,
+      "alchemy_upgrade": 1,
+      "stack_downgrade_tier_1": 3,
+      "stack_downgrade_tier_2": 3,
+      "stack_downgrade_tier_3": 3,
+      "xp_pump_upgrade": 1,
+      "crafting_upgrade": 1,
+      "void_upgrade": 1,
+      "inception_upgrade": 1,
+      "magnet_upgrade": 1,
+      "advanced_pump_upgrade": 1,
+      "advanced_alchemy_upgrade": 1,
+      "compacting_upgrade": 1,
+      "stack_upgrade_starter_tier": 3,
+      "advanced_compacting_upgrade": 1,
+      "advanced_filter_upgrade": 1,
+      "auto_blasting_upgrade": 1,
+      "deposit_upgrade": 1,
+      "pickup_upgrade": 1,
+      "advanced_void_upgrade": 1,
+      "tank_upgrade": 2,
+      "advanced_refill_upgrade": 1,
+      "survival_infinity_upgrade": 1
+    },
+    "groupLimits": {
+      "tool_swapper": 1,
+      "pickup": 1,
+      "filter": 1,
+      "anvil": 1,
+      "smithing": 1,
+      "stack": 3,
+      "inception": 1,
+      "xp_pump": 1,
+      "refill": 1,
+      "tank": 2,
+      "compacting": 1,
+      "mob_catcher": 1,
+      "cooking": 1,
+      "feeding": 1,
+      "magnet": 1,
+      "restock": 1,
+      "stonecutter": 1,
+      "alchemy": 1,
+      "jukebox": 1,
+      "battery": 1,
+      "deposit": 1,
+      "everlasting": 1,
+      "void": 1,
+      "infinity": 1,
+      "crafting": 1,
+      "pump": 1
+    },
+    "cooking": {
+      "speed": 1.0,
+      "fuelEfficiency": 1.0,
+      "inputFilters": 8,
+      "fuelFilters": 4,
+      "filterColumns": 4,
+      "retryMinimum": 10,
+      "retryMaximum": 60,
+      "idleTicks": 10
+    },
+    "compacting": {
+      "interval": 5,
+      "maximumOperations": 64,
+      "extraShapes": [
+        {
+          "width": 3,
+          "height": 3,
+          "pattern": "111101111"
+        }
+      ],
+      "itemOverrides": {}
+    },
+    "magnet": {
+      "range": 3,
+      "advancedRange": 5,
+      "activeTicks": 10,
+      "idleTicks": 40
+    },
+    "feeding": {
+      "range": 3,
+      "idleTicks": 100,
+      "hungryTicks": 10
+    },
+    "alchemy": {
+      "range": 3,
+      "interval": 5
+    },
+    "refill": {
+      "range": 3,
+      "interval": 5
+    },
+    "stack": {
+      "baseMultiplier": 1.0,
+      "multipliers": {
+        "stack_downgrade_tier_1": 0.125,
+        "stack_downgrade_tier_2": 0.0625,
+        "stack_downgrade_tier_3": 0.03125,
+        "stack_upgrade_starter_tier": 1.5,
+        "stack_upgrade_omega_tier": 2.147483647E9,
+        "stack_upgrade_tier_1": 2.0,
+        "stack_upgrade_tier_2": 4.0,
+        "stack_upgrade_tier_3": 8.0,
+        "stack_upgrade_tier_4": 16.0
+      },
+      "excludedItems": []
+    },
+    "tank": {
+      "capacityPerRow": 4000,
+      "stackRatio": 1.0,
+      "transferPerRow": 20,
+      "minimumTransfer": 1000,
+      "containerTicks": 20
+    },
+    "battery": {
+      "capacityPerRow": 10000,
+      "stackRatio": 1.0,
+      "transferPerRow": 20
+    },
+    "pump": {
+      "playerRange": 3,
+      "worldRange": 4,
+      "handTicks": 3,
+      "handlerTicks": 20,
+      "idleTicks": 40,
+      "handGraceTicks": 60
+    },
+    "experience": {
+      "range": 3,
+      "interval": 5,
+      "transferPoints": 50,
+      "allowMending": true,
+      "mendingPoints": 5
+    },
+    "jukebox": {
+      "size": 24,
+      "rowWidth": 4
+    },
+    "allowAlwaysVoid": true
+  },
+  "automation": {
+    "conduits": {
+      "itemsPerOperation": 8,
+      "itemIntervalTicks": 10,
+      "fluidMbPerTick": 100,
+      "energyPerTick": 256,
+      "maximumNetworkNodes": 2048,
+      "maximumEndpointVisitsPerTick": 128
+    },
+    "engine": {
+      "waterCapacityMb": 4000,
+      "energyCapacity": 32000,
+      "waterMbPerTick": 1,
+      "energyPerTick": 40,
+      "energyOutputPerTick": 256,
+      "containerTransferMbPerTick": 1000
+    }
+  }
+}
